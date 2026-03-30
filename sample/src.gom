@@ -1,0 +1,14 @@
+===== main.gom =====
+
+const const name = "Ross"!
+
+const var reverse_flag = false
+
+if (reverse_flag === false) {
+   reverse!
+   print("This function was ran in reverse")!
+}
+
+reverse_flag = true!
+
+name?
